@@ -1,0 +1,33 @@
+﻿
+# Datos y resultados generados
+data/
+models/
+outputs/
+reports/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Credenciales
+.env
+.env.*
+.streamlit/secrets.toml
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+reports/latex/*.pdf
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
